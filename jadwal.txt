@@ -1,5 +1,3 @@
-
-text/plain jadwal.txt ( HTML document, UTF-8 Unicode text, with CRLF line terminators )
 #color.bg
 ----------------------------------------
 #color.title
