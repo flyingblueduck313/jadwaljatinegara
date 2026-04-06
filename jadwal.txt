@@ -1,7 +1,7 @@
 #color.bg
 ----------------------------------------
 #color.title
-<c><fs:32>Jadwal Sidang 562aaaa
+<c><fs:32>Jadwal Sidang 562
 <c><fs:20>Jakarta Jatinegara 562
 ----------------------------------------
 #color.jadwal
